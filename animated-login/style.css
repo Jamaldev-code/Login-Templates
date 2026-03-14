@@ -1,0 +1,105 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(-45deg,#667eea,#764ba2,#6b8cff,#8f94fb);
+background-size:400% 400%;
+
+animation:gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.login-box{
+
+background:white;
+padding:40px;
+width:320px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+text-align:center;
+
+animation:fadeIn 1s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.login-box h2{
+margin-bottom:25px;
+}
+
+.login-box input{
+
+width:100%;
+padding:12px;
+
+margin:10px 0;
+
+border:1px solid #ccc;
+border-radius:5px;
+
+}
+
+.login-box button{
+
+width:100%;
+padding:12px;
+
+border:none;
+
+background:#667eea;
+color:white;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+.login-box button:hover{
+background:#5a67d8;
+}
+
+.forgot{
+margin-top:10px;
+}
+
+.forgot a{
+text-decoration:none;
+color:#667eea;
+font-size:14px;
+}
